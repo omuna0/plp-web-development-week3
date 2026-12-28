@@ -170,4 +170,281 @@ footer {
     .video-section iframe {
         height: 220px;
     }
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap');
+
+
+:root {
+    --primary-color: #245b52;
+    --secondary-color: #3b8172;
+    --accent-color: #e5a84b;
+    --background-color: #f3f7f6;
+    --card-color: #ffffff;
+    --text-color: #293b38;
+    --border-color: #dce7e3;
+    --light-green: #eaf3f0;
 }
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 25px;
+    line-height: 1.6;
+}
+
+
+h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+
+#main-header {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 35px 25px;
+    margin: 0 auto 30px;
+    border: 1px solid var(--primary-color);
+    border-radius: 15px;
+    max-width: 1100px;
+    box-shadow: 0 4px 12px rgba(36, 91, 82, 0.12);
+}
+
+#main-header img {
+    display: block;
+    margin: 0 auto 12px;
+}
+
+#main-header h1 {
+    color: white;
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+#main-header p {
+    color: #e2eeeb;
+    margin: 5px 0;
+}
+
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+.add-expense-section {
+    background-color: var(--card-color);
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+#expense-form {
+    max-width: 600px;
+}
+
+#expense-form label {
+    display: block;
+    color: var(--text-color);
+    font-weight: 600;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    color: var(--text-color);
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(59, 129, 114, 0.12);
+}
+
+
+#expense-form > button {
+    background-color: var(--primary-color);
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 24px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#expense-form > button:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+
+.expenses-section {
+    background-color: var(--card-color);
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+
+.expenses-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+
+.expenses-section th,
+.expenses-section td {
+    padding: 14px;
+    border: 1px solid var(--border-color);
+    text-align: left;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.expenses-section thead {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.expenses-section th {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+
+.expenses-section tbody tr:nth-child(even) {
+    background-color: var(--light-green);
+}
+
+.expenses-section tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+
+.expenses-section tbody tr:hover {
+    background-color: #d9ebe5;
+    transition: background-color 0.2s;
+}
+
+
+.help-section {
+    background-color: var(--card-color);
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.help-section details {
+    padding: 12px;
+    background-color: var(--light-green);
+    border-radius: 8px;
+}
+
+.help-section summary {
+    color: var(--primary-color);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+.video-section {
+    background-color: var(--card-color);
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.video-section iframe {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: 315px;
+    border: none;
+    border-radius: 8px;
+}
+
+
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin: 25px auto 0;
+    border-radius: 10px;
+    max-width: 1100px;
+}
+
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    #main-header {
+        padding: 25px 15px;
+    }
+
+    #main-header h1 {
+        font-size: 23px;
+    }
+
+    .add-expense-section,
+    .expenses-section,
+    .help-section,
+    .video-section {
+        padding: 16px;
+    }
+
+    .expenses-section {
+        overflow-x: auto;
+    }
+
+    .expenses-section table {
+        min-width: 500px;
+    }
+
+    .video-section iframe {
+        height: 220px;
+    }
+}
+
+
