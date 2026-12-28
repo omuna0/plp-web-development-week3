@@ -1,177 +1,7 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333;
-    margin: 0;
-    padding: 20px;
-    line-height: 1.6;
-}
 
-
-#main-header {
-    text-align: center;
-    background-color: #1f4e79;
-    color: white;
-    padding: 25px;
-    border-radius: 10px;
-    margin-bottom: 25px;
-}
-
-#main-header img {
-    display: block;
-    margin: 0 auto 10px;
-}
-
-#main-header h1 {
-    margin: 10px 0;
-}
-
-
-.add-expense-section,
-.expenses-section,
-.help-section,
-.video-section {
-    background-color: white;
-    padding: 20px;
-    margin-bottom: 20px;
-    border-radius: 8px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-}
-
-h2 {
-    color: #1f4e79;
-}
-
-
-#expense-form {
-    max-width: 500px;
-}
-
-#expense-form label {
-    display: block;
-    font-weight: bold;
-    margin-top: 12px;
-}
-
-
-input:not([type="submit"]),
-select {
-    width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    margin-bottom: 12px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    box-sizing: border-box;
-    font-size: 15px;
-}
-
-
-input:focus,
-select:focus {
-    border-color: #1f4e79;
-    outline: 2px solid #b3d7f2;
-}
-
-
-#expense-form > button {
-    background-color: #1f4e79;
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 5px;
-    font-size: 15px;
-    cursor: pointer;
-    margin-top: 10px;
-}
-
-
-#expense-form > button:hover {
-    background-color: #163957;
-}
-
-
-.expenses-section table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 15px;
-}
-
-
-.expenses-section th,
-.expenses-section td {
-    border: 1px solid #ddd;
-    padding: 12px;
-    text-align: left;
-}
-
-
-.expenses-section thead {
-    background-color: #1f4e79;
-    color: white;
-}
-
-
-.expenses-section tbody tr:nth-child(even) {
-    background-color: #f2f2f2;
-}
-
-
-.expenses-section tbody tr:hover {
-    background-color: #dceaf5;
-    cursor: pointer;
-}
-
-
-.help-section details {
-    padding: 10px;
-    background-color: #f4f6f9;
-    border-radius: 5px;
-}
-
-.help-section summary {
-    font-weight: bold;
-    cursor: pointer;
-    color: #1f4e79;
-}
-
-
-.video-section iframe {
-    width: 100%;
-    max-width: 560px;
-    height: 315px;
-    border: none;
-    border-radius: 5px;
-}
-
-
-footer {
-    text-align: center;
-    background-color: #1f4e79;
-    color: white;
-    padding: 15px;
-    border-radius: 8px;
-}
-
-
-@media screen and (max-width: 600px) {
-    body {
-        padding: 10px;
-    }
-
-    .expenses-section {
-        overflow-x: auto;
-    }
-
-    .expenses-section table {
-        min-width: 500px;
-    }
-
-    .video-section iframe {
-        height: 220px;
-    }
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap');
+
 
 
 :root {
@@ -183,6 +13,7 @@ footer {
     --text-color: #293b38;
     --border-color: #dce7e3;
     --light-green: #eaf3f0;
+    --white-color: #ffffff;
 }
 
 
@@ -199,7 +30,7 @@ body {
     line-height: 1.6;
 }
 
-
+h1,
 h2 {
     font-family: 'Poppins', sans-serif;
     font-weight: 600;
@@ -214,7 +45,7 @@ h2 {
 
 #main-header {
     background-color: var(--primary-color);
-    color: white;
+    color: var(--white-color);
     text-align: center;
     padding: 35px 25px;
     margin: 0 auto 30px;
@@ -226,11 +57,12 @@ h2 {
 
 #main-header img {
     display: block;
+    width: 70px;
     margin: 0 auto 12px;
 }
 
 #main-header h1 {
-    color: white;
+    color: var(--white-color);
     font-size: 30px;
     margin: 8px 0;
 }
@@ -239,6 +71,7 @@ h2 {
     color: #e2eeeb;
     margin: 5px 0;
 }
+
 
 
 main {
@@ -273,14 +106,20 @@ input,
 select {
     width: 100%;
     padding: 12px;
+    margin-top: 5px;
     margin-bottom: 12px;
     font-family: 'DM Sans', sans-serif;
     font-size: 15px;
     color: var(--text-color);
-    background-color: #ffffff;
+    background-color: var(--white-color);
     border: 1px solid var(--border-color);
     border-radius: 7px;
     transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+
+input:not([type="submit"]) {
+    box-sizing: border-box;
 }
 
 
@@ -292,9 +131,10 @@ select:focus {
 }
 
 
+
 #expense-form > button {
     background-color: var(--primary-color);
-    color: white;
+    color: var(--white-color);
     font-family: 'DM Sans', sans-serif;
     font-size: 15px;
     font-weight: 600;
@@ -312,6 +152,7 @@ select:focus {
 }
 
 
+
 .expenses-section {
     background-color: var(--card-color);
     padding: 25px;
@@ -322,11 +163,11 @@ select:focus {
 }
 
 
+
 .expenses-section table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
-    overflow: hidden;
 }
 
 
@@ -340,7 +181,7 @@ select:focus {
 
 .expenses-section thead {
     background-color: var(--primary-color);
-    color: white;
+    color: var(--white-color);
 }
 
 .expenses-section th {
@@ -354,14 +195,15 @@ select:focus {
 }
 
 .expenses-section tbody tr:nth-child(odd) {
-    background-color: #ffffff;
+    background-color: var(--white-color);
 }
-
 
 .expenses-section tbody tr:hover {
     background-color: #d9ebe5;
+    cursor: pointer;
     transition: background-color 0.2s;
 }
+
 
 
 .help-section {
@@ -370,6 +212,7 @@ select:focus {
     margin-bottom: 25px;
     border: 1px solid var(--border-color);
     border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
 }
 
 .help-section details {
@@ -384,6 +227,10 @@ select:focus {
     cursor: pointer;
 }
 
+.help-section details p {
+    margin-top: 12px;
+}
+
 
 .video-section {
     background-color: var(--card-color);
@@ -391,6 +238,7 @@ select:focus {
     margin-bottom: 25px;
     border: 1px solid var(--border-color);
     border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
 }
 
 .video-section iframe {
@@ -405,7 +253,7 @@ select:focus {
 
 footer {
     background-color: var(--primary-color);
-    color: white;
+    color: var(--white-color);
     text-align: center;
     padding: 18px;
     margin: 25px auto 0;
@@ -414,7 +262,14 @@ footer {
 }
 
 
+.expenses-section td {
+    color: var(--text-color);
+}
+
+
+
 @media screen and (max-width: 600px) {
+
     body {
         padding: 12px;
     }
@@ -445,6 +300,8 @@ footer {
     .video-section iframe {
         height: 220px;
     }
+
+    #expense-form > button {
+        width: 100%;
+    }
 }
-
-
