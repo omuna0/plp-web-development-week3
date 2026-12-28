@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Budget Tracker</title>
+
+  
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="main-header">
+
+        <img
+            src="https://cdn-icons-png.flaticon.com/512/3135/3135706.png"
+            alt="Budget Tracker Logo"
+            width="70"
+        >
+
+        <h1>My Budget Tracker</h1>
+
+        <p>Track your income and expenses in one place.</p>
+
+    </header>
+
+
+    <main>
+
+ 
+        <section class="add-expense-section">
+
+            <h2>Add Expense</h2>
+
+            <form id="expense-form">
+
+            
+                <label for="expense-name">Expense Name:</label>
+
+                <input
+                    type="text"
+                    id="expense-name"
+                    name="expense-name"
+                    placeholder="Enter expense name"
+                >
+
+                <label for="expense-amount">Amount:</label>
+
+                <input
+                    type="number"
+                    id="expense-amount"
+                    name="expense-amount"
+                    placeholder="Enter amount"
+                >
+
+              
+                <label for="expense-category">Category:</label>
+
+                <select id="expense-category" name="expense-category">
+
+                    <option value="">Select Category</option>
+                    <option value="food">Food</option>
+                    <option value="transport">Transport</option>
+                    <option value="rent">Rent</option>
+                    <option value="entertainment">Entertainment</option>
+                    <option value="other">Other</option>
+
+                </select>
+
+            
+                <label for="expense-date">Date:</label>
+
+                <input
+                    type="date"
+                    id="expense-date"
+                    name="expense-date"
+                >
+
+            
+                <button type="button">Add Expense</button>
+
+            </form>
+
+        </section>
+
+
+     
+        <section class="expenses-section">
+
+            <h2>Your Expenses</h2>
+
+      
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Groceries</td>
+                        <td>KSh 3,500</td>
+                        <td>Food</td>
+                        <td>2026-12-02</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bus Fare</td>
+                        <td>KSh 600</td>
+                        <td>Transport</td>
+                        <td>2026-12-04</td>
+                    </tr>
+
+                    <tr>
+                        <td>House Rent</td>
+                        <td>KSh 12,000</td>
+                        <td>Rent</td>
+                        <td>2026-12-05</td>
+                    </tr>
+
+                    <tr>
+                        <td>Movie Ticket</td>
+                        <td>KSh 1,200</td>
+                        <td>Entertainment</td>
+                        <td>2026-12-08</td>
+                    </tr>
+
+                    <tr>
+                        <td>Phone Credit</td>
+                        <td>KSh 500</td>
+                        <td>Other</td>
+                        <td>2026-12-10</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Collapsible Instructions -->
+        <section class="help-section">
+
+            <details>
+
+                <summary>How to Use This Tracker</summary>
+
+                <p>
+                    Enter the name of your expense, the amount,
+                    select a category, and choose the date.
+                    The Add Expense button is not functional yet.
+                    The expense table displays sample records.
+                </p>
+
+            </details>
+
+        </section>
+
+
+     
+        <section class="video-section">
+
+            <h2>Learn About Budgeting</h2>
+
+            <p>
+                Watch this video to learn more about managing
+                your personal budget.
+            </p>
+
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/HQzoZfc3GwQ"
+                title="Personal Budgeting Tips"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+
+        </section>
+
+    </main>
+
+
+
+    <footer>
+
+        <p>My Budget Tracker - 2026</p>
+
+    </footer>
+
+</body>
+
+</html>
